@@ -1,0 +1,340 @@
+{
+  "title": "Первый сигнал",
+  "rounds": [
+    {
+      "id": "r1",
+      "title": "Раунд 1",
+      "categories": [
+        {
+          "id": "c0",
+          "title": "Кино и сериалы",
+          "questions": [
+            {
+              "id": "0-0",
+              "value": 100,
+              "question": "Сколько фильмов в трилогии?",
+              "answer": "Три",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "0-1",
+              "value": 200,
+              "question": "Как называется короткий ролик с фрагментами будущего фильма?",
+              "answer": "Трейлер",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "0-2",
+              "value": 300,
+              "question": "Как называют перевод реплик с полной заменой голосов актёров?",
+              "answer": "Дубляж",
+              "acceptedAnswers": [
+                "Дублирование"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "0-3",
+              "value": 400,
+              "question": "Как называется фильм о событиях до начала уже вышедшего фильма?",
+              "answer": "Приквел",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "0-4",
+              "value": 500,
+              "question": "Как называют краткое появление знаменитости в эпизоде фильма?",
+              "answer": "Камео",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "title": "Музыка",
+          "questions": [
+            {
+              "id": "1-0",
+              "value": 100,
+              "question": "Сколько музыкантов в дуэте?",
+              "answer": "Два",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "1-1",
+              "value": 200,
+              "question": "Какой инструмент имеет 88 клавиш в стандартном современном варианте?",
+              "answer": "Фортепиано",
+              "acceptedAnswers": [
+                "Рояль",
+                "Пианино"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "1-2",
+              "value": 300,
+              "question": "Какой прибор отстукивает ровный ритм для занятий музыкой?",
+              "answer": "Метроном",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "1-3",
+              "value": 400,
+              "question": "Какая нота идёт сразу после си вверх по гамме до мажор?",
+              "answer": "До",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "1-4",
+              "value": 500,
+              "question": "Как называется постепенное усиление громкости?",
+              "answer": "Крещендо",
+              "acceptedAnswers": [
+                "Crescendo"
+              ],
+              "explanation": "",
+              "media": null
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "title": "Новый год",
+          "questions": [
+            {
+              "id": "2-0",
+              "value": 100,
+              "question": "Какой месяц наступает после декабря?",
+              "answer": "Январь",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "2-1",
+              "value": 200,
+              "question": "Что отсчитывают двенадцать раз в полночь на башенных часах?",
+              "answer": "Удары",
+              "acceptedAnswers": [
+                "Удары часов"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "2-2",
+              "value": 300,
+              "question": "Сколько дней в году, если в феврале 29 дней?",
+              "answer": "366",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "2-3",
+              "value": 400,
+              "question": "Когда в Бухаресте полночь 1 января, сколько времени в Лондоне при разнице в два часа?",
+              "answer": "22:00 31 декабря",
+              "acceptedAnswers": [
+                "Десять вечера"
+              ],
+              "explanation": "Лондон отстаёт на два часа.",
+              "media": null
+            },
+            {
+              "id": "2-4",
+              "value": 500,
+              "question": "На какой день недели придётся 1 января следующего года, если сегодня пятница, 1 января високосного года?",
+              "answer": "Воскресенье",
+              "acceptedAnswers": [],
+              "explanation": "366 дней — это 52 недели и ещё два дня.",
+              "media": null
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "title": "География",
+          "questions": [
+            {
+              "id": "3-0",
+              "value": 100,
+              "question": "Какой океан самый большой по площади?",
+              "answer": "Тихий океан",
+              "acceptedAnswers": [
+                "Тихий"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "3-1",
+              "value": 200,
+              "question": "Какая река протекает через Париж?",
+              "answer": "Сена",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "3-2",
+              "value": 300,
+              "question": "Как называется столица Канады?",
+              "answer": "Оттава",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "3-3",
+              "value": 400,
+              "question": "Какая страна целиком окружает Лесото?",
+              "answer": "ЮАР",
+              "acceptedAnswers": [
+                "Южно-Африканская Республика"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "3-4",
+              "value": 500,
+              "question": "Какой пролив разделяет Европу и Африку у берегов Испании?",
+              "answer": "Гибралтарский пролив",
+              "acceptedAnswers": [
+                "Гибралтарский"
+              ],
+              "explanation": "",
+              "media": null
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "title": "Слова",
+          "questions": [
+            {
+              "id": "4-0",
+              "value": 100,
+              "question": "Как называется слово с противоположным значением?",
+              "answer": "Антоним",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "4-1",
+              "value": 200,
+              "question": "Сколько букв в русском алфавите?",
+              "answer": "33",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "4-2",
+              "value": 300,
+              "question": "Что получится, если переставить буквы слова «сосна», чтобы назвать устройство для перекачивания воды?",
+              "answer": "Насос",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "4-3",
+              "value": 400,
+              "question": "Каким термином называют слова «топот» и «шалаш» за их особенность при чтении справа налево?",
+              "answer": "Палиндромы",
+              "acceptedAnswers": [
+                "Палиндром"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "4-4",
+              "value": 500,
+              "question": "Как называется стихотворение, в котором первые буквы строк складываются в слово или фразу?",
+              "answer": "Акростих",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "title": "Обо всём",
+          "questions": [
+            {
+              "id": "5-0",
+              "value": 100,
+              "question": "Сколько минут в четверти часа?",
+              "answer": "15",
+              "acceptedAnswers": [],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "5-1",
+              "value": 200,
+              "question": "Какой газ растения поглощают при фотосинтезе для образования сахаров?",
+              "answer": "Углекислый газ",
+              "acceptedAnswers": [
+                "CO₂"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "5-2",
+              "value": 300,
+              "question": "Как называется наименьшее простое число?",
+              "answer": "Два",
+              "acceptedAnswers": [
+                "2"
+              ],
+              "explanation": "",
+              "media": null
+            },
+            {
+              "id": "5-3",
+              "value": 400,
+              "question": "Сколько рёбер у куба?",
+              "answer": "12",
+              "acceptedAnswers": [],
+              "explanation": "По четыре сверху, снизу и между основаниями.",
+              "media": null
+            },
+            {
+              "id": "5-4",
+              "value": 500,
+              "question": "Десять гостей пожали друг другу руки по одному разу. Сколько было рукопожатий?",
+              "answer": "45",
+              "acceptedAnswers": [],
+              "explanation": "Каждый пожал девять рук. Делим 90 на два, чтобы не считать каждую пару дважды.",
+              "media": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
